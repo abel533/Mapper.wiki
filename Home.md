@@ -31,4 +31,5 @@
 4.  [代码生成器](4.generator)
 5.  [扩展通用接口](5.extend)
 6.  [Example 用法](6.example)
-7.  [常见问题](7.faq)
+7.  [二级缓存配置](7.cache)
+8.  [常见问题](faq)
