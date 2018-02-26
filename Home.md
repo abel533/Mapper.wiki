@@ -35,3 +35,20 @@
     - [7.1 二级缓存配置](7.1.cache)
     - [7.2 TypeHandler 用法](7.2.typehandler)
 8.  [常见问题](faq)
+9.  [更新日志](changelog)
+
+## 捐赠
+
+项目的发展离不开你的支持，请作者喝杯咖啡吧！
+
+支付宝
+
+![支付宝](http://mybatis.tk/images/alipay.png)
+
+微信
+
+![微信](http://mybatis.tk/images/weixinpay.png)
+
+## 想要获取该项目最新消息，可以关注下方公众号
+
+![微信公众号](http://mybatis.tk/images/wxgzh.jpg)

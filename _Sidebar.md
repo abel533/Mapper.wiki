@@ -15,3 +15,4 @@
     - [7.1 二级缓存配置](7.1.cache)
     - [7.2 TypeHandler 用法](7.2.typehandler)
 8.  [常见问题](faq)
+9.  [更新日志](changelog)
