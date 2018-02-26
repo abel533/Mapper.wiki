@@ -31,5 +31,7 @@
 4.  [代码生成器](4.generator)
 5.  [扩展通用接口](5.extend)
 6.  [Example 用法](6.example)
-7.  [二级缓存配置](7.cache)
+7.  其他配置和用法
+    - [7.1 二级缓存配置](7.1.cache)
+    - [7.2 TypeHandler 用法](7.2.typehandler)
 8.  [常见问题](faq)
