@@ -8,7 +8,9 @@
     -  [2.3 主键策略](2.3-generatedvalue)
     -  [2.4 乐观锁](2.4-version)
 3.  [配置介绍](3.config)
-4.  [代码生成器](4.generator)
+4.  代码生成器
+    - [4.1 通用 Mapper 专用代码生成器](4.1.mappergenerator)
+    - [4.2 通用代码生成器](4.2.codegenerator)
 5.  [扩展通用接口](5.extend)
 6.  [Example 用法](6.example)
 7.  其他配置和用法
