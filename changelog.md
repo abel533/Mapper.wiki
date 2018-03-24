@@ -1,5 +1,62 @@
 # 更新日志
 
+## 4.0.1 - 2018-03-26
+
+- 解决 Config 中 ORDER 配置在 Spring Boot 中无法生效的问题
+- 更新 [4.1 专用代码生成器](https://github.com/abel533/Mapper/wiki/4.1.mappergenerator) 文档，使用全新的内容
+
+### mapper-spring-boot-starter 更新到 2.0.1 版本
+
+- 升级 mapper-core 到 1.0.1 （和 4.0.1 中的 core 相同）
+- 升级 mybatis 到 3.4.6
+- 升级 mybatis-spring 到 1.3.2
+
+### ORDER 参数(别名: order, before)
+
+`<selectKey>`中的`order`属性，可选值为`BEFORE`和`AFTER`。
+
+后来为了方便在 Spring Boot 中配置该参数，符合 Boot 的规范，增加了 `order`  和 `before` 两个别名。
+
+在 3.1 的配置以及 2.3.2 和 2.3.3 中都提到了这个参数。
+
+在支持主键递增，满足 2.3.2 中的情况时，配置如下：
+
+```properties
+//Properties 方式配置时
+ORDER=AFTER
+//还可以
+order=AFTER
+//或
+before=false
+
+//Spring Boot 中，比上面多个前缀，并且 ORDER 不能使用
+mapper.order=AFTER
+//或者（Spring Boot）
+mapper.before=false
+```
+
+在类似Oracle序列或者通用的 UUID 时，配置如下：
+
+```properties
+//Properties 方式配置时
+ORDER=BEFORE
+//还可以
+order=BEFORE
+//或
+before=true
+
+//Spring Boot 中，比上面多个前缀，并且 ORDER 不能使用
+mapper.order=BEFORE
+//或者（Spring Boot）
+mapper.before=true
+```
+
+**上面示例中有多种写法，使用时按照需要选择一种即可，切勿同时配置！**
+
+## 4.0.0 - 2018-03-19
+
+更新内容太多，请查看 [4.0 更新日志](4.0.changelog)。
+
 ## 3.5.3 - 2018-03-06
 
 - 解决 MapperHelper.setConfig 方法中没有处理 mappers 的 BUG，主要影响 starter 中的使用。
