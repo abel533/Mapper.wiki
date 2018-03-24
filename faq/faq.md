@@ -23,7 +23,7 @@
 
 按照类加载顺序，persistence-api-1.0.jar 会更早的加载，因此会出错。
 
-解决版本就是排除 Mapper 自带的这个依赖，使用 hibernate 这个 JPA 就能解决。
+解决办法就是排除 Mapper 自带的这个依赖，使用 hibernate 这个 JPA 就能解决。
 
 排除方式如下：
 
