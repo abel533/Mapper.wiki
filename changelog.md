@@ -17,7 +17,7 @@
 
 - `wrapKeyword` 增加对表名关键字的处理。
 - 增加 `IdListMapper`，完善 IdList 方法，增加测试。
-- `@Id` 列设置 `set id = id` 时，增加判断 `updateable` 属性，默认 true，设置 false 后，不添加 set id = id。
+- `@Id` 列设置 `set id = id` 时，增加判断 `updateable` 属性，默认 `true`，设置 `false` 后，不添加 `set id = id`。
 
 ### 4.0.1 - 2018-03-26
 
