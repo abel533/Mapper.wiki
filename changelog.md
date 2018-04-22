@@ -1,6 +1,25 @@
 # 更新日志
 
-## 4.0.1 - 2018-03-26
+## 4.0.2 - 2018-04-22
+
+- `@KeySql` 注解增加 `genId` 方式，后续提供详细使用文档。
+- `tk.mybatis.mapper.additional.insert.InsertListMapper` 增加对 `@KeySql` 注解 `genId` 方法的支持。
+- `tk.mybatis.mapper.additional.insert.InsertListMapper` 增加 `@RegisterMapper` 注解，此问题应该是之前导致常见问题的主要原因。
+
+- 增加 `MetaObjectUtil` 兼容 MyBatis 不同版本，该工具类来自分页插件 PageHelper。
+
+- 完善乐观锁，增加 `NextVersion` 实例缓存。
+- 乐观锁增加对 `java.sql.Timestamp` 的支持。
+
+- 增加拆分项目后缺失的 **spring-devtools.properties**。
+- 增加通用聚合查询方法 **by liuchan**
+- 重构聚合查询，改为执行的时候进行拼接查询语句。
+
+- `wrapKeyword` 增加对表名关键字的处理。
+- 增加 `IdListMapper`，完善 IdList 方法，增加测试。
+- `@Id` 列设置 `set id = id` 时，增加判断 `updateable` 属性，默认 true，设置 false 后，不添加 set id = id。
+
+### 4.0.1 - 2018-03-26
 
 - 解决 Config 中 ORDER 配置在 Spring Boot 中无法生效的问题
 - 更新 [4.1 专用代码生成器](https://github.com/abel533/Mapper/wiki/4.1.mappergenerator) 文档，使用全新的内容
