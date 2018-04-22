@@ -36,6 +36,7 @@
     -  [2.2 数据库映射](2.2-mapping)
     -  [2.3 主键策略](2.3-generatedvalue)
     -  [2.4 乐观锁](2.4-version)
+    -  [2.5 全局主键](2.5-genId)
 3.  [配置介绍](3.config)
 4.  代码生成器
     - [4.1 专用代码生成器](4.1.mappergenerator)
