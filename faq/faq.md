@@ -56,6 +56,15 @@ mapper.mappers=x.y.z.BaseMapper
 
 **在[1.集成通用 Mapper](https://github.com/abel533/Mapper/wiki/1.integration) 文档中有很多种集成方式，文档中详细介绍了如何进行配置。**
 
+### 1.1 使用 Devtools 时也会引发上面的问题
+
+由于 Devtools 使用不同的类加载器实现的动态加载，经过测试发现 Spring Boot 使用 Devtools 的时候，`@RegisterMapper` 等类会使用 `RestarClassLoader` 进行加载，而 `AppClassLoader` 会加载不需要重启的类，
+而前者的 parent 是后者，这就导致 `AppClassLoader` 加载的 `XXMapper` ，在初始化时，由于获取不到另一个类加载器加载的注解类，导致获取失败，因而导致了初始化失败，后续方法都无法调用（包括Example创建）。
+
+目前的解决版本就是先禁用 Devtools，后续更新会尝试解决该问题。
+
+该问题影响的版本为：4.0.0~4.0.2。
+
 ### 2. Example 无法获取实体类xxx.Yyy对应的表名! 
 
 常见异常：
