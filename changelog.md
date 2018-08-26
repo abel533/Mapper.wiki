@@ -1,5 +1,17 @@
 # 更新日志
 
+## 4.0.4 - 2018-08-26
+
+- 增加一个差异更新的方法 updateByDiffer 根据两个参数 old 和 newer 进行差异更新，当对应某个字段值不同时才会更新。
+- 添加 `updateByPrimaryKeySelectiveWithForceUpdate` (#344) **by Huang Changyuan**
+- KeySql 注解增加 GenSql 配置，允许自定义主键 SQL 生成方式。
+- 修改两个 insertList 参数为 List<? extends T>, fixed #370。
+- 增加一个基于通用 Mapper 的全套完整架构的多个项目，这些项目在 [guozilanTK](https://github.com/guozilanTK) 组织中。
+
+## 4.0.3 - 2018-06-19
+
+- 完善对 devtools 的支持。
+
 ## 4.0.2 - 2018-04-22
 
 - `@KeySql` 注解增加 `genId` 方式，后续提供详细使用文档。
