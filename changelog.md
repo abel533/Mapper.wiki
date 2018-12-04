@@ -10,7 +10,7 @@
 - 增加 Oracle 批量插入方法，在 `OracleMapper` 中 by qrqhuangcy #467
 - 通过反射设置主键值，解决 issue #445 和 #461，mysql 和 sqlserver 特殊的插入操作不在需要指定 `keyProperty` by 孙昊 #469
 - delete 所有相关方法去掉乐观锁条件 by JiangYongKang #405
-- 逻辑删除功能的selectByExample,updateByExample,updateByExampleSelective条件where中加入逻辑删除字段的未删除条件 by duwey #458
+- (**逻辑删除注解功能严重Bug，请勿使用该版本的逻辑删除功能。**)逻辑删除功能的selectByExample,updateByExample,updateByExampleSelective条件where中加入逻辑删除字段的未删除条件 by duwey #458
 - insertList 方法增加非空校验
 - 避免多处潜在的 NPE 风险 by 何昇邦 #398
 
