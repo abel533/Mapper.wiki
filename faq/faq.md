@@ -126,3 +126,7 @@ https://github.com/abel533/Mapper/blob/819ad48389d1766a6a8304aae282a58be9132708/
     </exclusions>
 </dependency>
 ```
+
+### 5. mysql的驱动版本导致的mapper-generator生成实体类的@Id问题
+
+参考：https://github.com/abel533/Mapper/issues/463
