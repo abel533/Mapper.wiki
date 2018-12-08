@@ -1,5 +1,13 @@
 # 更新日志
 
+## 4.1.1 - 2018-12-08
+
+- 修复正常场景下逻辑删除注解会出现的严重 Bug
+- 去掉了4.0.3版本增加的更新时的 set id = id 功能，避免不必要的更新，需要自己在业务层避免更新空对象时的 SQL 语法错误。
+- ColumnType、LogicDelete、Order、Version 四个注解现在可以用于方法上了。
+- 解决 @KeySql GenId 覆盖已有 ID 的问题 fixed #482
+- 解决 Example 中 public Criteria andEqualTo(Object param) 参数可能为 null 时的错误 fixed #425
+
 ## 4.1.0 - 2018-11-25
 
 - 增加文档 [快速入门 - MyBatis 为什么需要通用 Mapper](https://blog.csdn.net/isea533/article/details/83045335)
