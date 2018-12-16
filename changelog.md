@@ -1,5 +1,19 @@
 # 更新日志
 
+## 4.1.2 - 2018-12-16
+
+**强烈推荐升级，尤其是 mapper-spring-boot-starter 需要升级到 2.1.2 版本**
+
+- **bug修复** 解决 insertList 无法处理 DynamicTableName 问题，现在所有批量插入都支持动态表名了。 by [wugh](https://gitee.com/david-woo) [pr#14](https://gitee.com/free/Mapper/pulls/14)
+
+### mapper-spring-boot-starter 相关更新
+
+- 解决判断 `MapperFactoryBean` 包名错误的大 BUG（2.x 版本），应该是 `tk.mybatis.spring.mapper.MapperFactoryBean` 而不是 `org.mybatis.spring.mapper.MapperFactoryBean`，这个 BUG 导致了 issues 中出现的 WARN 警告。
+- 现在即使扫描到了基类Mapper，也会排除带有 `@RegisterMapper` 注解的接口。
+- 使用 starter 时，可以配置 mybatis.base-packages 属性，配置该属性后在自动扫描时，会扫描指定的目录，并且不会要求接口带 `@Mapper` 注解。
+- 和 MyBatis 官方 Starter 同步，增加 `mybatis.typeAliasesSuperType` 属性。
+- 升级 Spring Boot 版本到 2.1.1.RELEASE
+
 ## 4.1.1 - 2018-12-08
 
 - 修复正常场景下逻辑删除注解会出现的严重 Bug
