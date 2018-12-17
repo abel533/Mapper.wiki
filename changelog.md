@@ -14,6 +14,14 @@
 - 和 MyBatis 官方 Starter 同步，增加 `mybatis.typeAliasesSuperType` 属性。
 - 升级 Spring Boot 版本到 2.1.1.RELEASE
 
+### @RegisterMapper 注解简单介绍
+
+通用 Mapper 3.x 版本的时候是必须配置 mapper.mappers 属性的，从 4.x 开始增加了 @RegisterMapper 注解，该注解用于所有通用方法接口上，也用于所有作为基类的接口。该注解有以下主要作用。
+
+1. 初始化扫描 Mapper 时，如果发现了接口的 super interface 中（递归）存在带有 @RegisterMapper 注解，就会认为当前 Mapper 继承了通用方法，就会对该 Mapper 进行特殊处理。通用 Mapper 提供的所有通用接口都带有该注解。
+2. 如果你实现了自己的基类接口例如 MyMapper，你可以给这个接口添加 @RegisterMapper 注解，添加后所有继承 MyMapper 的接口都会被自动处理，不需要配置 mapper.mappers 属性。
+3. 和 Spring 集成时，从 basePackages 扫描的时候，如果发现接口上有 @RegisterMapper 注解，就会忽略该接口。
+
 ## 4.1.1 - 2018-12-08
 
 - 修复正常场景下逻辑删除注解会出现的严重 Bug
