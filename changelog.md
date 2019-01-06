@@ -1,5 +1,22 @@
 # 更新日志
 
+## 4.1.3 - 2019-01-06
+
+- fix: 根据条件更新，version参数获取不到的bug 王福顺 [#pr506](https://github.com/abel533/Mapper/pull/506)
+- lombok 增加 Data 和 EqualsAndHashCode 注解支持，如果使用了 Data，Getter Setter ToString EqualsAndHashCode 会被忽略。
+
+Spring Boot Starter 升级到 2.1.3 版本。
+
+在 Spring Boot 项目中，使用 generator 时，指定最新版本：
+
+```xml
+<dependency>
+    <groupId>tk.mybatis</groupId>
+    <artifactId>mapper-generator</artifactId>
+    <version>1.1.3</version>
+</dependency>
+```
+
 ## 4.1.2 - 2018-12-16
 
 **强烈推荐升级，尤其是 mapper-spring-boot-starter 需要升级到 2.1.2 版本**
