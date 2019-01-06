@@ -45,12 +45,13 @@
 
 支付宝
 
-![支付宝](https://mybatis.tk/img/ali_pay.png)
+<img width="360" src="https://camo.githubusercontent.com/4af3ab81f88d87abfb9c67f9c6bba84047b079e1/68747470733a2f2f6d7962617469732e746b2f696d672f616c695f7061792e706e67" alt="支付宝" data-canonical-src="https://mybatis.tk/img/ali_pay.png">
 
 微信
 
-![微信](https://mybatis.tk/img/wx_pay.png)
+<img width="360" src="https://camo.githubusercontent.com/56a0b0aa0c09116cb0ef2f3ebe7f6d7103705a98/68747470733a2f2f6d7962617469732e746b2f696d672f77785f7061792e706e67" alt="微信" data-canonical-src="https://mybatis.tk/img/wx_pay.png">
 
 ## 想要获取该项目最新消息，可以关注下方公众号
 
-![微信公众号](http://mybatis.tk/images/wxgzh.jpg)
+<img width="360" src="https://user-images.githubusercontent.com/1787798/49347874-dfa26500-f6dc-11e8-937d-098678fc3a3d.jpg" alt="微信" data-canonical-src="https://user-images.githubusercontent.com/1787798/49347874-dfa26500-f6dc-11e8-937d-098678fc3a3d.jpg">
+
