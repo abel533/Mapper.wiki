@@ -45,11 +45,11 @@
 
 支付宝
 
-![支付宝](http://mybatis.tk/images/alipay.png)
+![支付宝](https://mybatis.tk/img/ali_pay.png)
 
 微信
 
-![微信](http://mybatis.tk/images/weixinpay.png)
+![微信](https://mybatis.tk/img/wx_pay.png)
 
 ## 想要获取该项目最新消息，可以关注下方公众号
 
