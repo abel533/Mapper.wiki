@@ -1,5 +1,10 @@
 # 更新日志
 
+## 4.1.4 - 2019-01-10
+
+- 解决乐观锁使用 Timestamp 类型时的赋值错误，使用 <bind> 标签临时存储值，sql 中通过 #{} 赋值解决。针对乐观锁时间戳和数字类型添加测试，fixed #IQY5R.
+- 因为 updateByExample 和 updateByExampleSelective 是批量更新，所以去掉了乐观锁条件，这两个方法不支持乐观锁。
+
 ## 4.1.3 - 2019-01-06
 
 - fix: 根据条件更新，version参数获取不到的bug 王福顺 [#pr506](https://github.com/abel533/Mapper/pull/506)
