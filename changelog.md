@@ -1,5 +1,12 @@
 # 更新日志
 
+## 4.1.5 - 2019-01-28
+
+- [新增] 代码生成工具增加 swagger支持 by **wugh**
+- [新增] 代码生成工具增 生成generateColumnConsts时候,增加DB_XXX 记录字段名,用于pageHelper分页 或 排序 by **wugh**
+- [新增] 代码生成工具增加 generateDefaultInstanceMethod 生成实体类时候增加defaultInstance静态方法,创建带数据库默认值的实例,主要用于批量插入时,减少重复添加数据库默认值操作,办不支持时间类型 by **wugh**
+- [BUG] Example 更新方法中，set 更新列中排除乐观锁字段
+
 ## 4.1.4 - 2019-01-10
 
 - 解决乐观锁使用 Timestamp 类型时的赋值错误，使用 <bind> 标签临时存储值，sql 中通过 #{} 赋值解决。针对乐观锁时间戳和数字类型添加测试，fixed #IQY5R.
