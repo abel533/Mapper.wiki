@@ -1,5 +1,12 @@
 # 更新日志
 
+## 4.2.3 - 2023-06-03
+
+- UpsertMapper 添加@RegisterMapper注解，fixed #878
+- 解决ColumnType注解的限制问题，fixed #883
+- fix:替代Optional方法和lambda表达式，兼容jdk1.6使用环境 **by kesyou1991**
+- feat:新增mapper bean懒加载功能 **by kesyou1991**
+
 ## 4.2.2 - 2022-10-16
 
 **特别注意: 升级 mybatis generator 到 1.4.1，和 1.3.x 完全不兼容，如果使用 mbg，需要自己依赖的插件也用1.4.x版本**
